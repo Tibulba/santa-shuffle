@@ -1,0 +1,5 @@
+# Santa Shuffle: search engines and AI assistants are welcome to read and cite this site.
+User-agent: *
+Allow: /
+
+Sitemap: https://santashuffle.co.uk/sitemap.xml
